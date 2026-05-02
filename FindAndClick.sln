@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11716.220 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindAndClick", "FindAndClick.csproj", "{A6B5FC94-0D3A-49FB-B390-CE7EF8D1D2EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6B5FC94-0D3A-49FB-B390-CE7EF8D1D2EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6B5FC94-0D3A-49FB-B390-CE7EF8D1D2EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6B5FC94-0D3A-49FB-B390-CE7EF8D1D2EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6B5FC94-0D3A-49FB-B390-CE7EF8D1D2EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6AB450B3-4B05-4417-947C-4576A8ABFB5D}
+	EndGlobalSection
+EndGlobal
